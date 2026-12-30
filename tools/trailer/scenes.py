@@ -164,8 +164,8 @@ def board(t):
 def combo(t,j):
     # Reaction IDs and target positions taken from wave one's event log.
     rid,step,uid,pair,word,desc = [
-        (3,65,1037,(1,3),"FREEZE","Stop an enemy in its tracks."),
-        (2,65,1006,(3,2),"MELT","The second hit deals more damage."),
+        (3,65,1037,(3,1),"FREEZE","Stop an enemy in its tracks."),
+        (2,65,1006,(2,3),"MELT","The second hit deals more damage."),
         (4,125,1056,(2,4),"OVERLOAD","Blast nearby enemies.")][j]
     event=next(r for r in match()["waves"]["1"]["frames"][step][1] if r[:2]==[rid,uid])
     point=event[2:]
