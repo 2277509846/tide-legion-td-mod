@@ -1,6 +1,6 @@
 # Tide Legion TD
 
-**v2.6.1** · [简体中文](README.zh-CN.md) · [Install](#install-and-choose-a-language) · [First wave](#your-first-wave) · [Elements](#elemental-reactions) · [Troubleshooting](#troubleshooting)
+**v2.6.2** · [简体中文](README.zh-CN.md) · [Install](#install-and-choose-a-language) · [First wave](#your-first-wave) · [Elements](#elemental-reactions) · [Troubleshooting](#troubleshooting)
 
 Defend a shared throne on an island in *Don't Starve Together*, solo or with up to three friends. Each side has four lanes. You command one, and AI fills open seats. A match lasts up to **20 waves**, usually **25–35 minutes**. Destroy the enemy throne to win early.
 
@@ -128,7 +128,7 @@ From the repository root, run the following command with Python 3.10 or later. P
 python -B -X utf8 tests/install.py --package-only
 ```
 
-Extract `dist/tide_legion_td-2.6.1-public.zip` as described [above](#install-and-choose-a-language). You can also copy the entire `tide_legion_td` folder from a checkout into `mods`.
+Extract `dist/tide_legion_td-2.6.2-public.zip` as described [above](#install-and-choose-a-language). You can also copy the entire `tide_legion_td` folder from a checkout into `mods`.
 
 ## Test a balance change
 

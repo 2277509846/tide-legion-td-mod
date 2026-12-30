@@ -2,7 +2,9 @@ name = "Tide Legion TD · 潮汐军团"
 description = [[Defend your throne in 20 waves with 1–4 players and AI allies. Pick one of three buffs each wave. Right-click the Tide Gate near spawn. Use a default surface with ocean. All players need this mod. English by default, configurable per player.
 1～4 人合作守王，电脑补位。20 波双元素混编，每波免费三选一。右键出生点旁的潮汐之门登岛。新世界保留海洋，已有潮汐岛可续玩。全员需安装同版模组，默认英文，可在模组设置选择简体中文。]]
 author = "Tide Legion TD"
-version = "2.6.1"
+version = "2.6.2"
+icon_atlas = "modicon.xml"
+icon = "modicon.tex"
 api_version = 10
 dst_compatible = true
 dont_starve_compatible = false

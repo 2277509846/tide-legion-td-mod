@@ -1,5 +1,11 @@
 # Tide Legion TD artwork
 
+## Mod list icon
+
+The [shield](../tools/trailer/crest.svg) appears in the game's mod list. Run `python -B -X utf8 tools/mod_icon.py` from the project root to rebuild `tide_legion_td/modicon.tex` and inspect the preview in `dist/workshop/modicon.png`. Keep the texture name in sync with `modicon.xml` and `modinfo.lua`. Run `python -B -X utf8 tests/test_install.py` to check the packaged icon and its atlas.
+
+## Element icons
+
 ![Water drop, flame, snow crystal and lightning icons at game size](elements/preview.png)
 
 The four original [element icons](elements/) use a 96 × 96 SVG canvas. Each icon appears on cards, below the unit and beside a health bar during a temporary elemental aura. The bottom rows in the preview show how the outlines read at 28 and 18 pixels.

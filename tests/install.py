@@ -13,6 +13,7 @@ GAME = Path(os.environ.get("DST_GAME", r"D:\Games\Steam\steamapps\common\Don't S
 MOD = ROOT / "tide_legion_td"
 DEST = GAME / "mods" / MOD.name
 ICON_PACK = Path("anim/tlt_elements.zip")
+ASSETS = (ICON_PACK, Path("modicon.xml"), Path("modicon.tex"))
 PROMO = Path("scripts/tlt_promotion.lua")
 OLD_ART = [Path("anim") / f"tlt_{role}{i:02}.zip"
            for role, n in (("guard", 12), ("send", 6)) for i in range(1, n+1)]
@@ -60,7 +61,10 @@ def public_files():
     files = {p.relative_to(MOD): p.read_bytes() for p in MOD.rglob("*.lua") if p.is_file()}
     if files.get(PROMO, b"").strip() != b"return false":
         raise ValueError(f"Expected a disabled public module at {PROMO}")
-    files[ICON_PACK] = (MOD / ICON_PACK).read_bytes()
+    for asset in ASSETS:
+        files[asset] = (MOD / asset).read_bytes()
+    if not files[Path("modicon.tex")].startswith(b"KTEX"):
+        raise ValueError("Invalid mod icon. Run tools/mod_icon.py to rebuild.")
     files[Path("LICENSE")] = (ROOT / "LICENSE").read_bytes()
     for name in ("README.md", "README.zh-CN.md"):
         files[Path(name)] = player_guide(ROOT / name)
@@ -69,7 +73,7 @@ def public_files():
 
 def verify_runtime():
     """Require the installed gameplay scripts and a known build's client config."""
-    for src in [*MOD.rglob("*.lua"), MOD / ICON_PACK]:
+    for src in [*MOD.rglob("*.lua"), *(MOD / asset for asset in ASSETS)]:
         relative = src.relative_to(MOD)
         actual = (DEST / relative).read_bytes()
         if actual != src.read_bytes() and (relative != PROMO or actual != local_promotion()):

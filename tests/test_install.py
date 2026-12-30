@@ -4,11 +4,13 @@ import os
 from pathlib import Path
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
 import unittest
 from unittest.mock import patch
+from xml.etree import ElementTree
 from zipfile import ZipFile
 
 import install
@@ -76,6 +78,37 @@ class InstallTest(unittest.TestCase):
             for ref in re.findall(r"\]\(([^)#]+)", text):
                 if "://" not in ref:
                     self.assertIn(Path(ref), public)
+
+    def test_mod_list_icon(self):
+        self.command("--package-only")
+        files = self.read_package("public")
+        info = files[Path("modinfo.lua")].decode("utf8")
+        def setting(name):
+            return re.search(r'(?m)^' + name + r'\s*=\s*"([^"]+)"', info)[1]
+
+        atlas = ElementTree.fromstring(files[Path(setting("icon_atlas"))])
+        self.assertEqual(atlas.tag, "Atlas")
+        self.assertEqual(atlas.find("Texture").get("filename"), setting("icon"))
+        self.assertEqual(atlas.find("Elements/Element").attrib, {
+            "name": setting("icon"), "u1": "0", "v1": "0", "u2": "1", "v2": "1",
+        })
+        tex = files[Path(setting("icon"))]
+        magic, flags = struct.unpack_from("<4sI", tex)
+        self.assertEqual(magic, b"KTEX")
+        self.assertEqual((flags >> 4) & 31, 2)  # BC3
+        levels = (flags >> 13) & 31
+        self.assertEqual(levels, 9)
+        expected = 8 + 10 * levels
+        for level in range(levels):
+            side = 256 >> level
+            block = max(4, side)
+            self.assertEqual(struct.unpack_from("<HHHI", tex, 8 + 10 * level),
+                             (side, side, 4 * block, block * block))
+            expected += block * block
+        self.assertEqual(len(tex), expected)
+
+        (self.mod / "modicon.tex").write_bytes(b"not a texture")
+        self.command("--package-only", success=False)
 
     def test_switch_back_to_public(self):
         (self.game / "data/databundles").mkdir(parents=True)
