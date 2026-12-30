@@ -1,0 +1,4 @@
+[
+  {"name": "方案 A · 19 攻", "changes": {"wave.13.normal.damage": 19}},
+  {"name": "方案 B · 18 攻", "changes": {"wave.13.normal.damage": 18}}
+]

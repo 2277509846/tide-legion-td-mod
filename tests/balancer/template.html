@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+  <title>潮汐军团 · 平衡测试</title>
+  <style>{{css}}</style>
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <svg viewBox="0 0 56 56" width="46" height="46" fill="none" aria-hidden="true">
+        <circle cx="28" cy="28" r="23" stroke="#c8a969" stroke-width="1.5"/>
+        <path d="M28 0l4 10h-8ZM0 28l9-3v6Zm56 0-9-3v6ZM28 56l-4-10h8Z" fill="#ecc88b"/>
+        <path d="M28 14v19M17 19l3 8h16l3-8" stroke="#f3d7a3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+        <path d="M12 35q4-5 10-1t11 0 11 0m-26 6q3-2 8 .5t12-1" stroke="#72d0ba" stroke-linecap="round" stroke-width="3"/>
+      </svg>
+      <div><strong>潮汐军团</strong><small>平衡测试报告</small></div>
+    </div>
+    <nav id="navigation" aria-label="统计页面"></nav>
+    <div class="stamp"><span>离线模拟</span><small id="generated"></small></div>
+  </aside>
+  <div class="workspace">
+    <header>
+      <label>数据<select id="dataset" aria-label="查看数据集"></select></label>
+      <label id="compare-label">对照<select id="compare" aria-label="曲线和指标对照组"></select></label>
+      <button class="outline" id="export" title="导出包含全部数据集的报告 JSON">导出 JSON</button>
+    </header>
+    <main id="view"></main>
+    <noscript>请在本机浏览器中允许 JavaScript 以查看交互式统计图表。</noscript>
+  </div>
+  <div id="tooltip" hidden role="tooltip"></div>
+  <script type="application/json" id="source">{{data}}</script>
+  <script>{{js}}</script>
+</body>
+</html>

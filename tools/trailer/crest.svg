@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bronze" x1="0" x2=".28" y1="0" y2="1">
+      <stop stop-color="#ffefb0"/>
+      <stop offset=".45" stop-color="#ffc962"/>
+      <stop offset=".77" stop-color="#b96a27"/>
+      <stop offset="1" stop-color="#f7a533"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".95" y2=".35">
+      <stop stop-color="#e7922e"/>
+      <stop offset=".37" stop-color="#ffdc82"/>
+      <stop offset=".54" stop-color="#fff1be"/>
+      <stop offset="1" stop-color="#ffb646"/>
+    </linearGradient>
+    <linearGradient id="field" x1=".42" y1="0" x2=".58" y2="1">
+      <stop stop-color="#05131f"/>
+      <stop offset=".47" stop-color="#12465c"/>
+      <stop offset="1" stop-color="#061825"/>
+    </linearGradient>
+    <linearGradient id="tide" x1=".65" y1="0" x2=".35" y2="1">
+      <stop stop-color="#bafde5"/>
+      <stop offset=".32" stop-color="#55ebda"/>
+      <stop offset=".72" stop-color="#16a4a9"/>
+      <stop offset="1" stop-color="#08506f"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M156 158Q67 157 9 116Q18 178 54 206L28 198Q40 246 83 274L57 268Q77 324 154 351L189 241Z" fill="#061825" stroke="#061825" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M9 116Q67 157 156 158L143 228Q30 215 9 116" fill="url(#bronze)"/>
+      <path d="M9 116Q67 157 156 158L134 177Q63 161 9 116" fill="#fff1be"/>
+      <path d="M24 141Q70 173 154 176L136 221Q45 207 24 141" fill="#082335"/>
+      <path d="M32 151Q68 177 142 183L132 205Q57 193 32 151" fill="#66ebd8"/>
+      <path d="M32 151Q67 180 145 195L132 205Q57 193 32 151" fill="#168ca0"/>
+      <path d="M28 198Q72 220 140 222L138 280Q53 269 28 198" fill="url(#tide)"/>
+      <path d="M28 198Q72 220 140 222L120 239Q62 228 28 198" fill="#a3fbe4"/>
+      <path d="M48 222Q76 246 134 253L143 286Q76 266 48 222" fill="#095870"/>
+      <path d="M57 268Q101 289 150 284L169 348Q95 332 57 268" fill="#147584"/>
+      <path d="M57 268Q101 289 150 284L128 313Q85 302 57 268" fill="#16a4a9"/>
+      <path d="M57 268Q101 289 150 284L133 301Q90 293 57 268" fill="#66ebd8"/>
+    </g>
+    <g id="horn">
+      <path d="M161 187L121 57L199 103L178 105Q209 140 236 85L256 176Z" fill="url(#bronze)" stroke="#061825" stroke-width="14" stroke-linejoin="round"/>
+      <path d="M121 57L199 103L178 105L159 96Z" fill="#fff1be"/>
+      <path d="M121 57L159 96L180 151L161 187Z" fill="url(#gold)"/>
+      <path d="M159 96L178 105Q209 140 236 85L226 117Q195 155 159 96" fill="#ffc962"/>
+      <path d="M159 96Q191 143 215 135L180 151Z" fill="#a4511e"/>
+      <path d="M121 57L163 167L161 187Z" fill="#fff1be"/>
+    </g>
+  </defs>
+  <use xlink:href="#wing"/>
+  <use xlink:href="#wing" transform="translate(512 0) scale(-1 1)"/>
+  <!-- The rim follows the changing slope of the shield. -->
+  <path d="M256 104Q179 157 76 166C87 341 142 434 256 498C370 434 425 341 436 166Q333 157 256 104Z" fill="url(#bronze)" stroke="#061825" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M76 166Q179 157 256 104L256 132Q196 176 101 186Z" fill="#fff1be"/>
+  <path d="M76 166C87 341 142 434 256 498L256 469C149 408 112 309 101 186Z" fill="url(#gold)"/>
+  <path d="M436 166C425 341 370 434 256 498L256 469C363 408 400 309 411 186Z" fill="#bf6a24"/>
+  <path d="M436 166C425 341 370 434 256 498Q402 405 436 166" fill="#ffcf6b"/>
+  <path d="M76 166Q88 293 149 380Q91 307 76 166" fill="#fff1be"/>
+  <path d="M256 126Q189 173 98 184C109 317 153 410 256 474C359 410 403 317 414 184Q323 173 256 126Z" fill="#061825" stroke="#6b391b" stroke-width="5"/>
+  <path d="M256 139Q190 186 111 194C121 313 165 398 256 456C347 398 391 313 401 194Q322 186 256 139Z" fill="url(#field)" stroke="#23838a" stroke-width="4"/>
+  <path d="M256 139V456C347 398 391 313 401 194Q322 186 256 139Z" fill="#061825" opacity=".45"/>
+  <path d="M116 202Q164 195 256 163L205 253L128 271Z" fill="#1d5263" opacity=".5"/>
+  <path d="M396 202Q348 195 256 163L307 253L384 271Z" fill="#0b3543"/>
+  <path d="M168 199Q256 171 344 199L393 195L362 220L310 214L256 240L202 214L150 220L119 195Z" fill="#061825"/>
+  <!-- Curling breaker and its reflection. -->
+  <path d="M132 288C193 309 194 231 267 222Q317 214 350 255Q313 241 292 264Q331 257 338 305C300 267 263 322 306 323Q345 324 384 271Q359 383 256 444Q164 390 132 288Z" fill="url(#tide)" stroke="#051724" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M132 288C193 309 194 231 267 222Q317 214 350 255Q303 225 257 260Q275 241 294 237C224 236 210 319 141 306Z" fill="#d3fff0"/>
+  <path d="M141 306Q190 332 244 272C260 257 269 257 282 257C234 281 235 330 289 335Q333 342 384 271Q359 383 256 444Q185 404 141 306" fill="#10718a"/>
+  <path d="M149 320Q195 337 234 295Q214 342 174 354Z" fill="#16a4a9"/>
+  <path d="M157 337Q200 339 218 323Q193 357 174 359Z" fill="#0b3543"/>
+  <path d="M292 264Q331 257 338 305Q311 265 272 298Q275 274 292 264" fill="#66ebd8"/>
+  <path d="M272 298Q301 273 326 296C289 279 281 323 306 323Q345 324 384 271Q357 339 301 341C274 341 248 315 272 298Z" fill="#16a4a9"/>
+  <path d="M179 363Q209 359 231 339Q251 357 292 359C336 359 359 316 384 271Q352 391 256 444Q202 408 179 363" fill="#061825"/>
+  <path d="M193 376Q219 369 233 358Q256 378 303 365Q281 383 247 382Q267 386 299 381L256 415Z" fill="#0e627b"/>
+  <path d="M212 375L233 358Q260 375 303 365Q265 391 212 375Z" fill="#26b4ba"/>
+  <path d="M180 366Q233 314 287 336C322 349 352 324 384 271Q363 352 315 365C261 379 262 326 180 366Z" fill="url(#tide)"/>
+  <path d="M180 366Q233 314 287 336C322 349 352 324 384 271Q341 362 289 346Q245 329 180 366Z" fill="#bafde5"/>
+  <path d="M181 370Q225 406 256 419Q298 399 331 370Q307 407 256 444Q205 407 181 370Z" fill="url(#gold)"/>
+  <path d="M256 419Q298 399 331 370Q307 407 256 444Z" fill="#b6641e"/>
+  <path d="M256 387L266 399L256 411L246 399Z" fill="#66ebd8"/>
+  <path d="M164 220L169 236L184 241L169 246L164 263L159 246L144 241L159 236Z" fill="#ffe39b"/>
+  <path d="M192 217L198 224L192 231L186 224Z" fill="#fff1be"/>
+  <!-- Crown prongs, band, and faceted sea-glass jewel. -->
+  <path d="M189 100L256 74L323 100L282 143H230Z" fill="#061825"/>
+  <use xlink:href="#horn"/>
+  <use xlink:href="#horn" transform="translate(512 0) scale(-1 1)"/>
+  <path d="M256 10L306 95L282 86L302 157H210L230 86L206 95Z" fill="url(#gold)" stroke="#061825" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M256 10L306 95L282 86L256 63Z" fill="#f8b245"/>
+  <path d="M256 10L206 95L230 86L256 63Z" fill="#fff1be"/>
+  <path d="M256 63L282 86L302 157H256Z" fill="#b7571c"/>
+  <path d="M256 63L230 86L210 157H256Z" fill="#efa33a"/>
+  <path d="M256 27L272 78L256 107L240 78Z" fill="#ffcf5c"/>
+  <path d="M256 27V107L240 78Z" fill="#fff9ce"/>
+  <path d="M142 153Q256 110 370 153L354 208Q256 180 158 208Z" fill="url(#bronze)" stroke="#061825" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M142 153Q256 110 370 153L353 161Q256 130 159 161Z" fill="#fff1be"/>
+  <path d="M159 161Q256 130 353 161L344 190Q256 168 168 190Z" fill="url(#gold)"/>
+  <path d="M158 208L168 190Q256 168 344 190L354 208Q256 180 158 208" fill="#c97020"/>
+  <path d="M182 173L193 160L206 169L195 182Z M330 173L319 160L306 169L317 182Z" fill="#71371b"/>
+  <path d="M256 104L302 160L256 219L210 160Z" fill="url(#gold)" stroke="#061825" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M256 104L302 160H256L210 160Z" fill="#fff1be"/>
+  <path d="M302 160L256 219V160Z" fill="#ad501d"/>
+  <path d="M256 126L284 160L256 197L228 160Z" fill="#16a4a9" stroke="#082132" stroke-width="7"/>
+  <path d="M256 126L228 160H256Z" fill="#d3fff0"/>
+  <path d="M256 126L284 160H256Z" fill="#66ebd8"/>
+  <path d="M256 197L284 160H256Z" fill="#0a6479"/>
+  <path d="M256 140L272 160L256 178L240 160Z" fill="#27cbbf"/>
+  <path d="M256 140L272 160L256 178Z" fill="#098999"/>
+  <path d="M244 144L246 152L254 155L246 157L244 165L242 157L234 155L242 152Z" fill="#fff"/>
+</svg>

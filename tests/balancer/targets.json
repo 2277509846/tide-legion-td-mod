@@ -1,0 +1,16 @@
+{
+  "min_seeds": 30,
+  "minutes": [25,35],
+  "early_win_pct": [15,30],
+  "first_win_pct": [45,55],
+  "timeout_pct_max": 5,
+  "lane_leaks_pct": {
+    "1-8": [3,10],
+    "9-15": [10,25],
+    "16-19": [15,35],
+    "boss": [25,45],
+    "final": [40,60]
+  },
+  "change_points": 5,
+  "change_pct": 10
+}
